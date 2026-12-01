@@ -135,7 +135,23 @@ export default {
     addOrder: function (event) {
       const map = event.currentTarget.getBoundingClientRect();
     },
+
     logTheOrder: function () {
+        if (!this.fullName || !this.email) {
+            alert("Du måste fylla i dina kontaktuppgifter!");
+                return;
+        }
+
+        if (!this.hasLocation) {
+            alert("Du måste välja en plats på kartan för att beställa!");
+                return;
+        }
+
+        if (!Object.values(this.orderedBurgers).some(amount => amount > 0)) {
+            alert("Du måste välja minst en burgare!");
+            return;
+              }
+
     console.log({
         orderedBurgers: this.orderedBurgers,
         fullName: this.fullName,
@@ -153,7 +169,8 @@ export default {
                                 },
                                 orderItems: this.orderedBurgers 
                               });
-  },
+                              alert("Tack för din beställning hos LIXBURGERS!");
+                                },                           
   addToOrder: function (event) {
   this.orderedBurgers[event.name] = event.amount;
      }
