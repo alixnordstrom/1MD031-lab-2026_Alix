@@ -1,0 +1,26 @@
+
+[
+  {
+    "name": "Donutburgare",
+    "kCal": 501,
+    "lactose": true,
+    "gluten": true,
+    "img": "/img/Burgare_1.jpeg"
+  },
+  {
+    "name": "Sockervadds burgare",
+    "kCal": 710,
+    "lactose": true,
+    "gluten": true,
+    "img": "/img/Burgare_2.webp"
+  },
+
+  {
+    "name": "Tropiska burgare",
+    "kCal": 475,
+    "lactose": false,
+    "gluten": true,
+    "img": "/img/Burgare_3.jpg"
+  }
+
+]

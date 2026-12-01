@@ -2,7 +2,16 @@
     <div id="orders">
       <div id="orderList">
         <div v-for="(order, key) in orders" v-bind:key="'order'+key">
-          #{{ key }}: {{ order.orderItems.join(", ") }}
+          #{{ key }}:
+          <ul>
+          <li v-for="(antal, namn) in order.orderItems" :key="namn">
+        {{ antal }} × {{ namn }}
+      </li>
+</ul>
+      <p v-if="order.customer">Namn: {{ order.customer.fullName }}</p>
+      <p v-if="order.customer"> Email: {{ order.customer.email }}</p>
+      <p v-if="order.customer"> Gender: {{ order.customer.gender }}</p>
+      <p v-if="order.customer"> Payment: {{ order.customer.payment }}</p>
         </div>
         <button v-on:click="clearQueue">Clear Queue</button>
       </div>
@@ -49,6 +58,16 @@
     background: rgba(255,255,255, 0.5);
     padding: 1em;
   }
+
+    #orderList > div {
+    padding: 8px 0;
+    border-bottom: 1px solid #aaa;
+  }
+
+  #orderList p {
+    margin: 2px 0 2px 12px;
+  }
+
   #dots {
     position: relative;
     margin: 0;
@@ -58,6 +77,7 @@
     height: 1078px;
     cursor: crosshair;
     background-image: url('/img/polacks.jpg');
+    overflow: scroll;
   }
   
   #dots div {

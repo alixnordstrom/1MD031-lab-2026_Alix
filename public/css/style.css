@@ -1,22 +1,39 @@
 @import url('https://fonts.googleapis.com/css2?family=Agbalumo&family=Cormorant:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;700&display=swap');
+
 body {
-    font-size: 12pt;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 13pt;
+    background-color: #fff5f9;
+    color: #333333;
+}
+
+header {
+    background-color: #ffb6d5;
+    padding: 40px;
+    text-align: center;
 }
 
 p {
-    color: red;
+    color: rgb(0, 0, 0);
 }
 
 h1 {
     font-family: 'Agbalumo';
     font-size: 36pt;
-}
-main, header, footer, nav ul {
-    max-width: 40rem;
+    border-radius: 30px;
+    padding: 2px 2px;
+    background-color: #fff5f9;
+    }
+
+main, footer, nav ul {
+    max-width: 1400rem;
+    padding: 20px;
+    border-radius: 15px; /* Gör rutans hörn rundade. */
     margin: 0 auto 0 auto;
 }
 main {
-    background-color: bisque;
+    background-color: rgb(255, 193, 246);
 }
 
 /* nav ul li {
@@ -27,12 +44,11 @@ main {
 } */
 
 header {
-    background-image: url("../img/polacks.jpg");
+    background-image: linear-gradient(#ffffffc9, #ffffff36), url("../img/pink_truck.jpeg");
     background-size: cover;
+    background-position: center 35%;
     overflow: hidden;
-    width: 100%;
     height: 200px;
-    opacity: 0.5;
 }
 
 header h1 {
@@ -62,3 +78,112 @@ nav li {
     color: green;
     font-weight: bold;
 }
+
+.burgare {  /* punkten betyder att css-regeln gäller alla element med class= "burgare" */
+    display: inline-block;
+    background-color: rgb(255, 244, 251);
+    padding: 20px;
+    border-radius: 15px; /* Gör rutans hörn rundade. */
+    border: 5px solid #ff82b6;
+    width: 300px;
+}
+
+.burgare img {  /* Centrera bilderna */
+    display: block;
+    margin: 0 auto;
+    padding-top: 20px;
+}
+
+.burgare h2 {  /* Centrera bilderna */
+    display: block;
+    margin: 0 auto;
+    text-decoration: underline;
+}
+
+#namn {
+    color: #b80068;
+    text-transform: uppercase;
+}
+
+#leverans {
+    text-align: center;
+    color: #91004d;
+}
+
+#slogan {
+    color: deeppink;
+    font-size: 18px;
+    font-style: italic;
+    font-family: serif;
+    background-color: white;
+    border-radius: 30px;
+    width: fit-content;
+    margin: 24px auto 0;
+    padding: 4px 12px;  
+
+}
+
+.Allergener {
+        color: rgb(207, 207, 207);
+        font-style: italic;
+        font-weight: 700;
+}
+
+h4.Allergener {
+    color: rgb(207, 207, 207);
+    font-style: italic;
+    text-align: center;
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.meny {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, min(100%, 350px));
+    gap: 40px;
+    justify-content: center;
+    max-width: 1130px;
+    margin: 0 auto;
+}
+
+.meny h2 {
+    grid-column: 1/-1;
+    text-align: center;
+}
+
+.form {
+    max-width: 500px;
+    margin: 30px auto;
+    text-align: center;
+    padding: 30px;
+    border: 5px dotted #ff0088;
+    background-color: #ff82b6;
+    border-radius: 15px;
+    box-sizing: border-box;
+}
+
+.form input[type="radio"] + label {
+    font-weight: 400;
+}
+
+.form label {
+    font-weight: 700;
+}
+
+#knapp:hover {
+    background-color: #91004d;
+    cursor:pointer;
+}
+
+#knapp {
+    background-color: rgb(255, 245, 252);
+    font-weight: 500;
+    font-family: 'Fredoka';
+    font-size: 18px;
+    text-decoration: underline;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 auto;
+    }
