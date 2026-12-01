@@ -131,10 +131,7 @@ export default {
         this.location.x = event.clientX - map.left;
         this.location.y = event.clientY - map.top;
         this.hasLocation = true;
-},
-    addOrder: function (event) {
-      const map = event.currentTarget.getBoundingClientRect();
-    },
+        },
 
     logTheOrder: function () {
         if (!this.fullName || !this.email) {
@@ -325,6 +322,7 @@ h4.Allergener {
     margin: 0 auto;
     background-color: #ff96ce;
     border-radius: 30px;
+    border: 3px solid #ff82b6;
     padding: 30px;
 
 }
